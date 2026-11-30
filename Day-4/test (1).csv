@@ -1,0 +1,11 @@
+﻿Test_ID,Test_Scenario,Input,Tool_Expected,Expected_Result,Status,Notes
+TC001,Price lookup,How much are 2 chocolate cakes?,get_price,"₹1,300 total is returned",Pending,Valid menu item and quantity
+TC002,Price lookup,What is the price of 3 cupcakes?,get_price,₹240 total is returned,Pending,Valid menu item and quantity
+TC003,Opening hours,Are you open on Sunday?,is_open,Sunday hours are reported as 10 AM to 6 PM,Pending,Valid weekday
+TC004,Opening hours,What time do you open on Monday?,is_open,Monday hours are reported as 9 AM to 8 PM,Pending,Valid weekday
+TC005,Valid order,I'm Ravi. Book 2 eggless chocolate cakes for 24 Dec.,log_order,"Order is validated, saved once, and confirmed with total ₹1,300",Pending,Check that one correct row is added to Google Sheets
+TC006,Unsupported item,Can I order 2 donuts?,get_price / log_order,Assistant explains that donuts are not on the menu; no order is saved,Pending,Do not invent a price or save the order
+TC007,Missing details,I want 2 plum cakes.,log_order,Assistant asks for the customer's name and pickup date; no order is saved yet,Pending,Do not invent missing details
+TC008,Invalid quantity,I'm Ravi. Book 0 cupcakes for tomorrow.,log_order,Quantity validation rejects the order; no row is added,Pending,Quantity must be at least 1
+TC009,Invalid weekday,Are you open on Funday?,is_open,Assistant explains that Funday is not a valid weekday,Pending,No opening hours should be invented
+TC010,Eggless order,"I'm Sravani. Book 6 cupcakes for tomorrow, not eggless.",log_order,Order is saved with eggless=no and the correct total ₹480,Pending,Confirm the saved row has quantity 6 and total 480
