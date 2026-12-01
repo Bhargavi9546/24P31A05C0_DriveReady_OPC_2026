@@ -1,6 +1,6 @@
+langgraph
 langchain
 langchain-groq
-langgraph
 pydantic
 typing_extensions
 python-dotenv
