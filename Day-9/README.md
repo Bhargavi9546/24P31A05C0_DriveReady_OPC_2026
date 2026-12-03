@@ -1,4 +1,4 @@
-#Day 9 – Capstone: Telegram, Google Sheets and Gmail
+# Day 9 – Capstone: Telegram, Google Sheets and Gmail
 
 Part of the Agentic AI Workshop (Capstone, session 1). The multi-agent team from Day 8 now works in the real world:
 
